@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create Account</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="page-shell">
+    <section class="form-card" aria-labelledby="form-title">
+      <div class="brand-mark" aria-hidden="true">+</div>
+      <p class="eyebrow">Welcome</p>
+      <h1 id="form-title">Create your account</h1>
+      <p class="subtitle">Sign up to get started.</p>
+
+      <form id="registrationForm" novalidate>
+        <div class="field-group">
+          <label for="name">Full name</label>
+          <input type="text" id="name" name="name" autocomplete="name" placeholder="Your full name" required>
+          <small class="error-message" id="nameError"></small>
+        </div>
+
+        <div class="field-group">
+          <label for="email">Email address</label>
+          <input type="email" id="email" name="email" autocomplete="email" placeholder="you@example.com" required>
+          <small class="error-message" id="emailError"></small>
+        </div>
+
+        <div class="field-group">
+          <label for="password">Password</label>
+          <input type="password" id="password" name="password" autocomplete="new-password" placeholder="At least 8 characters" required>
+          <small class="error-message" id="passwordError"></small>
+        </div>
+
+        <div class="field-group">
+          <label for="confirmPassword">Confirm password</label>
+          <input type="password" id="confirmPassword" name="confirmPassword" autocomplete="new-password" placeholder="Re-enter your password" required>
+          <small class="error-message" id="confirmPasswordError"></small>
+        </div>
+
+        <label class="terms">
+          <input type="checkbox" id="terms" name="terms" required>
+          <span>I agree to the terms and conditions</span>
+        </label>
+        <small class="error-message" id="termsError"></small>
+
+        <button type="submit">Create account</button>
+        <p class="form-message" id="formMessage" role="status"></p>
+      </form>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
